@@ -1,0 +1,13 @@
+pemeriksaan,nilai,status,tindak_lanjut
+Pasar dan bulan ganda,0.0,LOLOS,
+Harga survei nol atau negatif,0.0,LOLOS,
+Pasar dengan koordinat di luar Indonesia,0.0,LOLOS,
+"Harga hasil survei, persen dari semua harga di file",32.8,PERLU DICEK,Harga perkiraan model tidak dipakai
+Tahun tanpa satu pun harga survei,11.0,PERLU DICEK,Analisis dimulai Januari 2020
+"Harga hasil survei sejak Januari 2020, persen",89.2,LOLOS,
+Pasar tanpa satu pun harga survei sejak 2020,1.0,PERLU DICEK,Pasar itu tidak ikut dihitung
+Bulan dengan survei di kurang dari 100 pasar,5.0,PERLU DICEK,Harga nasional bulan itu dikosongkan
+Harga survei yang janggal,17.0,PERLU DICEK,Harga itu dikosongkan
+"Selisih terbesar baris Market Average dengan survei (Beras), poin persen",20.6,PERLU DICEK,Baris Market Average tidak dipakai
+"Harga minyak kelipatan Rp250, naik berapa poin persen sejak Juni 2024",82.9,PERLU DICEK,"Cara survei berubah (14.9% menjadi 97.8%), jadi perubahan kecil di sekitar 2024 tidak ditafsirkan"
+"Selisih terbesar dari PIHPS Bank Indonesia (Bawang merah), persen",-4.7,LOLOS,

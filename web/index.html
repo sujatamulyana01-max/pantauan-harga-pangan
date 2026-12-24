@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pantauan Harga Pangan Indonesia</title>
+<meta name="description" content="Peta interaktif harga delapan bahan pokok di 221 pasar sejak 2020, hanya dari harga yang dikumpulkan langsung di pasar.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2386c8ff'/%3E%3Ccircle cx='12' cy='19' r='8'/%3E%3Ccircle cx='23' cy='10' r='5' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preload" href="archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="gaya.css">
+<script src="umum.js" defer></script>
+<script src="peta-indonesia.js" defer></script>
+<script src="peta.js" defer></script>
+<script src="temuan.js" defer></script>
+</head>
+<body>
+<header class="lebar atas">
+  <h1>Di mana bahan pokok lebih mahal?</h1>
+  <p>Di Maluku dan Papua, delapan bahan pokok rata-rata 22% di atas harga tengah nasional. Polanya hampir tidak berubah sejak 2020.</p>
+</header>
+<main>
+  <section class="bidang">
+    <div class="lebar">
+      <h2>Setiap titik adalah satu pasar</h2>
+      <p class="catatan">Hitam lebih mahal dari harga tengah nasional, putih lebih murah, biru sama. Makin besar titiknya, makin jauh bedanya. Klik satu titik untuk melihat riwayatnya di bawah.</p>
+      <fieldset class="bahan">
+        <legend class="tersembunyi">Bahan</legend>
+      </fieldset>
+      <p class="catatan geser">Geser peta ke samping untuk melihat wilayah lain.</p>
+      <div class="kotak-peta">
+        <svg class="peta" viewBox="0 0 1200 456" role="img" aria-label="Peta Indonesia dengan satu titik untuk setiap pasar yang disurvei"></svg>
+        <div class="tip" hidden><b></b><span></span></div>
+      </div>
+      <div class="baris-bulan">
+        <button type="button">Putar</button>
+        <input type="range" min="0" max="82" value="82" aria-label="Bulan">
+        <output></output>
+      </div>
+      <div class="satu-pasar">
+        <div>
+          <label for="pasar">Satu pasar dibanding nasional</label>
+          <select id="pasar"></select>
+          <p aria-live="polite">Memuat harga</p>
+        </div>
+        <div><svg class="garis" role="img"></svg></div>
+      </div>
+      <p class="catatan">Garis hitam adalah pasar pilihan, garis biru adalah harga tengah nasional. <span class="soal-rentang" hidden>Bidang biru di ujung adalah tiga bulan ke depan, dan mencakup 80% galat prakiraan di masa lalu.</span></p>
+      <noscript><p class="catatan">Peta dan grafik ini butuh JavaScript. Angka utamanya ada di README repositori.</p></noscript>
+    </div>
+  </section>
+
+  <div class="lebar isi">
+    <section>
+    <h2>Bawang paling jauh bedanya, daging&nbsp;sapi paling rata</h2>
+    <div>
+    <p>Di Maluku dan Papua, bawang merah 51% di atas harga tengah nasional, sedangkan daging sapi hanya 3%. Angkanya rata-rata setahun terakhir.</p>
+    <table class="panas">
+      <caption class="tersembunyi">Selisih dari harga tengah nasional per bahan dan wilayah</caption>
+      <thead></thead><tbody></tbody>
+    </table>
+    </div>
+    </section>
+
+    <section>
+    <h2>Petanya hampir sama sejak 2020</h2>
+    <div>
+    <p>Setiap tahun, Maluku dan Papua berada 19% sampai 28% di atas harga tengah nasional. Dari 196 pasar yang datanya ada setiap tahun, urutan termahal pada 2020 dan 2026 hampir sama (korelasi 0,90).</p>
+    <svg class="tahunan" role="img" aria-label="Selisih rata-rata delapan bahan dari harga tengah nasional per wilayah, 2020 sampai 2026. Maluku dan Papua selalu paling tinggi, sekitar 20 persen di atas wilayah lain."></svg>
+    </div>
+    </section>
+
+    <section>
+    <h2>Lebaran menaikkan harga ayam, bukan beras</h2>
+    <div>
+    <p>Di bulan Lebaran dan bulan sesudahnya, harga daging ayam naik di enam dari enam tahun, rata-rata 6,6%. Daging sapi ikut naik, tapi hanya 1,2%. Bahan lain tidak konsisten, dan harga beras tidak bergerak.</p>
+    <svg class="lebaran" role="img" aria-label="Kenaikan harga di sekitar Lebaran, satu titik per tahun untuk setiap bahan. Semua titik daging ayam berada di atas nol."></svg>
+    <p class="kecil">Satu titik adalah satu Lebaran sejak 2020. Lebaran 2024 tidak bisa dihitung karena surveinya terputus. Kalau bulannya dipilih acak, kenaikan ayam sebesar itu hanya muncul di 0,8% kombinasi.</p>
+    </div>
+    </section>
+
+    <section>
+    <h2>Setahun terakhir, sapi, gula, dan minyak naik paling tinggi</h2>
+    <div>
+    <div class="gulir">
+      <table class="perubahan" hidden>
+        <caption>Harga tengah per kilo. Perubahan dihitung di pasar yang sama. Prakiraan meleset adalah rata-rata galatnya sejak 2025.</caption>
+        <thead><tr><th scope="col">Bahan</th><th scope="col" data-isi="bulan-harga">Harga</th><th scope="col">Setahun</th><th scope="col">Sejak Januari 2020</th><th scope="col">Prakiraan meleset</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    </div>
+    </section>
+
+    <section>
+    <h2>Tebakan paling sederhana sulit dikalahkan</h2>
+    <div>
+    <p>Enam cara meramal harga satu sampai tiga bulan ke depan diuji sejak Januari 2025. Yang paling tepat justru menganggap harganya sama dengan bulan lalu. Cara yang tahu tanggal Lebaran lebih baik untuk ayam, tapi tidak secara keseluruhan.</p>
+    <table class="cara">
+      <thead><tr><th scope="col">Cara meramal</th><th scope="col">Rata-rata meleset</th></tr></thead>
+      <tbody></tbody>
+    </table>
+    </div>
+    </section>
+
+    <section>
+    <h2>Dua pertiga harga di file aslinya buatan model</h2>
+    <div>
+    <p>Data Bank Dunia mengisi bulan dan pasar yang tidak disurvei dengan angka dari model. Di halaman ini semuanya dibuang, tersisa harga yang benar-benar dikumpulkan di pasar.</p>
+    <p>Baris rata-rata nasional di file itu juga tidak dipakai. Menurut baris itu, beras naik 24,1% dalam setahun. Di 202 pasar yang sama, kenaikannya hanya 3,5%.</p>
+    </div>
+    </section>
+
+    <section>
+    <h2>Yang perlu diingat</h2>
+    <div>
+    <ul>
+      <li>Beras di sini adalah beras medium menurut penggolongan Bank Indonesia (bawah, medium, super). Harga eceran tertinggi memakai penggolongan lain (medium dan premium), jadi keduanya tidak bisa dibandingkan langsung.</li>
+      <li>Semua bahan dihitung sama besar, padahal belanja beras jauh lebih banyak daripada bawang putih.</li>
+      <li>Setiap pasar juga dihitung sama. Maluku dan Papua hanya diwakili 22 pasar.</li>
+      <li>Harga nasional adalah nilai tengah, dan hanya dihitung kalau minimal 100 pasar disurvei. Bulan yang kurang dari itu dibiarkan kosong.</li>
+      <li>Cara survei berubah di paruh pertama 2024, dan sejak itu harga lebih sering dibulatkan. Perubahan kecil di sekitar waktu itu bisa berasal dari cara mencatatnya.</li>
+    </ul>
+    <p class="tautan"><a href="https://github.com/sujatamulyana01-max/pantauan-harga-pangan">Kode, metode, dan pengujiannya di GitHub</a></p>
+    </div>
+    </section>
+  </div>
+</main>
+<footer class="kaki">
+  <div class="lebar">
+    <p>Dibuat oleh Sujata Mulyana.</p>
+    <p>Data: Andrée, B. P. J. (2021). <i>Monthly food price estimates by product and market</i> (Version 2026-12-14). IDN_2021_RTFP_v02_M. Washington, DC: World Bank Microdata Library. <a href="https://doi.org/10.48529/2ZH0-JF55">doi.org/10.48529/2ZH0-JF55</a>. Lisensi CC BY 4.0. Data diringkas per bulan dan pasar. Bank Dunia tidak mendukung atau menyetujui halaman ini. Garis pantai dari <a href="https://www.naturalearthdata.com/">Natural Earth</a>, domain publik. Huruf Archivo, SIL Open Font License.</p>
+  </div>
+</footer>
+</body>
+</html>

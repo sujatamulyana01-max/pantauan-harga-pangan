@@ -1,0 +1,9 @@
+bahan,pasar,harga_awal,harga_akhir,perubahan_persen,persen_pasar_naik
+Minyak goreng,187,13275.0,23750.0,78.3,100.0
+Beras,184,11250.0,16000.0,43.0,100.0
+Gula pasir,186,13683.33,19000.0,39.0,100.0
+Daging sapi,168,120000.0,150000.0,25.0,99.4
+Daging ayam,184,31300.0,36500.0,14.6,90.8
+Telur ayam,188,23641.665,26500.0,9.9,93.1
+Bawang putih,188,32491.665,35500.0,7.4,75.0
+Bawang merah,188,35035.415,32750.0,-2.7,41.0
